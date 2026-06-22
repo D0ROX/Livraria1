@@ -70,7 +70,7 @@ public class Livro {
     }
 
     public LocalDateTime getDataAtualizacao(){
-        return dataCadastro;
+        return dataAtualizacao;
     }
 
     public void setDataAtualizacao(LocalDateTime dataAtualizacao){

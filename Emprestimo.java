@@ -5,8 +5,8 @@ public class Emprestimo {
     private int id;
     private Livro tituLivro;
     private String nomeCliente;
-    private LocalDateTime dataEmprestimo;
-    private LocalDateTime dataDevolucao;
+    public LocalDateTime dataEmprestimo;
+    public LocalDateTime dataDevolucao;
 
     public Emprestimo(int id, Livro tituLivro, String nomeCliente, LocalDateTime dataEmprestimo, LocalDateTime dataDevolucao){
         this.id = id;
@@ -32,7 +32,7 @@ public class Emprestimo {
         this.tituLivro = tituloLivro;
     }
 
-    public String getNomeCLiente(){
+    public String getNomeCliente(){
         return nomeCliente;
     }
 
